@@ -10,6 +10,7 @@ public class Q1 {
       String line;
       long res = 1L;
       for (int block = 0; block < 5; block++) {
+        int p = 0;
         List<char[]> map = new ArrayList<>();
         while ((line = br.readLine()) != null && !line.isEmpty()) {
           char[] cur = line.toCharArray();
